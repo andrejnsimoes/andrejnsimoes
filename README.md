@@ -57,11 +57,11 @@ Currently exploring: agent skills as a team baseline, LLM-maintained docs, and h
 ### 📺 What I'm watching
 
 <!-- YOUTUBE:START -->
+- [Jensen&#39;s worst month just got even worse...](https://www.youtube.com/watch?v=gDui2Yjezmo)
+- [Poteto&#39;s secret to quality AI Code](https://www.youtube.com/watch?v=oUxt3qG3QvE)
 - [Laravel PHP vs Rust vs Go: Same App, Three Versions](https://www.youtube.com/watch?v=2Gq5Br-FNxs)
 - [The wild world of tech in 2027...](https://www.youtube.com/watch?v=sPGzM3ktJVE)
 - [The End of Code Review](https://www.youtube.com/watch?v=UA3qEfR11zM)
-- [12 Rules for a Software Factory That Doesn&#39;t Ship Slop — Dex Horthy, Factory](https://www.youtube.com/watch?v=-NFMsM2y0Vk)
-- [Opus just lost to the last company you&#39;d expect...](https://www.youtube.com/watch?v=jP9yjEDlc4k)
 <!-- YOUTUBE:END -->
 
 [website]: https://teklinks.andrejnsimoes.com
